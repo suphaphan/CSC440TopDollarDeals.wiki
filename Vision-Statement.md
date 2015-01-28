@@ -38,5 +38,5 @@ A user will be able to visit the application with a web browser. Any user can cl
 An administrator can do all of the things that the user can do, with the addition of managing catalog information such as geographic region. An administrator will also be able to get into the user management subsystem from the main page, which will direct them to a page where they can search for users. After performing a user search the admin will be taken to a page that lists the results, and if an admin clicks a user result they will be taken to a user management page. From there the admin can manage user information such as name and geographic region. The admin will also be able to temporarily or permanently ban a user from the application.
 
 #Other Requirements and Constraints
-*Users are able to view the web app via mobile (responsive design)
+* Users are able to view the web app via mobile (responsive design)
 
